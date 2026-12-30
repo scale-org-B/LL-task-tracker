@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="40" viewBox="0 0 154 40" role="img" aria-labelledby="title desc">
+  <title id="title">Levine LLP Matter Portal</title>
+  <desc id="desc">Levine LLP wordmark for the matter portal</desc>
+  <rect x="1" y="1" width="38" height="38" rx="8" fill="#10233f"/>
+  <path d="M12 10h4.5v15.5H27V30H12V10Z" fill="#ffffff"/>
+  <path d="M21 10h4.5v11H32v4.5H21V10Z" fill="#8bd3dd"/>
+  <text x="48" y="17" fill="#10233f" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Levine LLP</text>
+  <text x="48" y="31" fill="#4f5f6f" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">Matter Portal</text>
+</svg>
